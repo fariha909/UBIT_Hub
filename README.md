@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # project
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# UBIT_Hub
+>>>>>>> 02cd5b659bbab9a3cc60f4a27d327e67912eb78e
